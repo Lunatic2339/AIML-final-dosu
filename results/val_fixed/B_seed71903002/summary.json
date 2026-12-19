@@ -1,0 +1,13 @@
+{
+  "variant": "B",
+  "unit": "half",
+  "num_classes": 24,
+  "seed": 71903002,
+  "val_group": "3bqXGMrfY4U",
+  "n_train": 244,
+  "n_val": 44,
+  "best_epoch": 13,
+  "best_val_acc_move": 1.0,
+  "val_acc_at_best": 0.6363636363636364,
+  "train_acc_at_best": 0.5081967213114754
+}

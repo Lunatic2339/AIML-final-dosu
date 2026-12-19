@@ -1,0 +1,86 @@
+﻿move,name,who,occurrence,vs_ref_q1_cm,vs_ref_q2_cm,vs_ref_q1_mirror_cm,starts,half_acc_pct
+3,Neck,3bq,1,0.0,10.2,3.7,same side,50
+3,Neck,3bq,2,2.0,10.3,4.4,same side,50
+3,Neck,9FJ,1,15.9,15.6,16.1,same side,48
+3,Neck,9FJ,2,14.3,14.1,14.3,same side,48
+3,Neck,O8i,1,5.9,11.8,7.2,same side,57
+3,Neck,O8i,2,6.4,11.8,7.5,same side,57
+3,Neck,qrD-L,1,10.6,11.7,11.3,same side,47
+3,Neck,qrD-L,2,14.0,13.4,13.9,opposite side,47
+3,Neck,qrD-R,1,6.1,11.3,6.6,same side,57
+3,Neck,qrD-R,2,13.7,14.9,13.7,opposite side,57
+3,Neck,xDw,1,7.5,11.2,8.1,same side,67
+3,Neck,z43,1,12.8,16.5,13.5,same side,50
+3,Neck,z43,2,13.1,17.0,13.7,same side,50
+5,Side,3bq,1,0.0,30.1,26.7,same side,50
+5,Side,3bq,2,10.1,28.7,28.5,same side,50
+5,Side,9FJ,1,28.5,37.8,38.1,same side,79
+5,Side,9FJ,2,23.5,36.0,36.2,same side,79
+5,Side,O8i,1,21.8,34.2,30.3,same side,75
+5,Side,O8i,2,20.8,34.1,30.4,same side,75
+5,Side,qrD-L,1,32.5,15.6,15.9,opposite side,0
+5,Side,qrD-L,2,32.3,14.7,14.9,opposite side,0
+5,Side,qrD-R,1,29.9,16.5,15.6,opposite side,0
+5,Side,qrD-R,2,29.3,16.2,15.1,opposite side,0
+5,Side,xDw,1,16.6,28.4,27.8,same side,67
+5,Side,z43,1,12.2,32.1,30.7,same side,62
+5,Side,z43,2,14.8,32.7,30.9,same side,62
+7,Trunk,3bq,1,0.0,13.9,15.6,same side,83
+7,Trunk,3bq,2,8.1,12.9,16.5,same side,83
+7,Trunk,9FJ,1,13.5,21.9,21.9,same side,79
+7,Trunk,9FJ,2,14.6,20.7,22.4,same side,79
+7,Trunk,O8i,1,19.7,23.2,23.7,same side,100
+7,Trunk,O8i,2,15.4,19.9,20.7,same side,100
+7,Trunk,qrD-L,1,16.4,12.9,14.3,opposite side,0
+7,Trunk,qrD-L,2,22.4,17.3,20.7,opposite side,0
+7,Trunk,qrD-R,1,17.1,12.8,17.2,same side,0
+7,Trunk,qrD-R,2,18.7,15.8,18.4,opposite side,0
+7,Trunk,xDw,1,7.3,15.7,17.2,same side,92
+7,Trunk,z43,1,8.2,15.3,17.7,same side,58
+7,Trunk,z43,2,8.9,15.2,17.7,same side,58
+9,Whole-body,3bq,1,0.0,25.1,22.9,same side,79
+9,Whole-body,3bq,2,6.8,23.8,23.0,same side,79
+9,Whole-body,9FJ,1,14.7,27.2,28.8,same side,67
+9,Whole-body,9FJ,2,12.8,31.3,28.7,same side,67
+9,Whole-body,O8i,1,15.7,31.3,29.7,same side,50
+9,Whole-body,O8i,2,27.3,20.6,15.8,opposite side,50
+9,Whole-body,qrD-L,1,25.3,12.3,18.5,opposite side,12
+9,Whole-body,qrD-L,2,27.4,13.8,18.9,opposite side,12
+9,Whole-body,qrD-R,1,22.1,12.3,13.9,opposite side,0
+9,Whole-body,qrD-R,2,21.0,14.9,13.7,opposite side,0
+9,Whole-body,xDw,1,11.3,23.3,22.1,same side,45
+9,Whole-body,z43,1,10.8,23.3,23.3,same side,54
+9,Whole-body,z43,2,12.3,24.1,24.9,same side,54
+4,Chest,3bq,1,0.0,12.9,6.7,same side,100
+4,Chest,3bq,2,3.2,12.8,7.6,same side,100
+4,Chest,9FJ,1,13.4,16.4,14.9,same side,100
+4,Chest,9FJ,2,15.4,17.9,16.8,same side,100
+4,Chest,O8i,1,11.4,15.5,13.7,same side,82
+4,Chest,O8i,2,10.5,14.9,13.0,same side,82
+4,Chest,qrD-L,1,10.8,16.4,12.4,same side,79
+4,Chest,qrD-L,2,8.4,14.4,10.5,same side,79
+4,Chest,qrD-R,1,11.9,16.2,14.3,same side,100
+4,Chest,qrD-R,2,9.3,14.5,11.6,same side,100
+4,Chest,xDw,1,12.5,17.3,14.3,same side,50
+4,Chest,z43,1,7.1,14.5,10.0,same side,96
+4,Chest,z43,2,7.6,14.4,10.2,same side,96
+8,Arm-leg 1,3bq,1,0.0,16.1,6.2,same side,100
+8,Arm-leg 1,3bq,2,4.3,16.6,7.6,same side,100
+8,Arm-leg 1,9FJ,1,22.2,25.3,23.4,same side,100
+8,Arm-leg 1,9FJ,2,18.5,22.2,20.1,same side,100
+8,Arm-leg 1,O8i,1,8.2,16.7,10.9,same side,100
+8,Arm-leg 1,O8i,2,9.7,18.1,12.1,same side,100
+8,Arm-leg 1,qrD-L,1,9.4,19.0,11.4,same side,100
+8,Arm-leg 1,qrD-L,2,9.0,19.5,10.2,same side,100
+8,Arm-leg 1,qrD-R,1,16.4,20.3,18.3,same side,100
+8,Arm-leg 1,qrD-R,2,7.0,16.7,9.6,same side,100
+8,Arm-leg 1,xDw,1,9.0,17.7,11.2,same side,100
+8,Arm-leg 1,z43,1,10.9,20.2,12.9,same side,100
+8,Arm-leg 1,z43,2,9.8,19.5,12.0,same side,100
+11,Arm-leg 2,3bq,1,0.0,15.3,10.2,same side,92
+11,Arm-leg 2,9FJ,1,13.9,19.9,18.1,same side,60
+11,Arm-leg 2,O8i,1,11.3,18.6,16.8,same side,92
+11,Arm-leg 2,qrD-L,1,22.1,26.7,21.6,opposite side,67
+11,Arm-leg 2,qrD-R,1,21.8,26.7,20.6,opposite side,100
+11,Arm-leg 2,xDw,1,17.1,23.6,19.4,same side,67
+11,Arm-leg 2,z43,1,7.0,17.9,12.8,same side,100

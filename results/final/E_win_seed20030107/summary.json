@@ -1,0 +1,11 @@
+{
+  "variant": "E_win",
+  "unit": "window",
+  "num_classes": 24,
+  "seed": 20030107,
+  "val_mode": "final",
+  "epochs": 30,
+  "n_train": 7146,
+  "saved_epoch": 30,
+  "train_acc_last": 0.9144976210467395
+}

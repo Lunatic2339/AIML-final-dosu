@@ -1,0 +1,14 @@
+{
+  "variant": "A",
+  "unit": "move",
+  "num_classes": 12,
+  "seed": 71903002,
+  "val_mode": "cv",
+  "val_group": "3bqXGMrfY4U",
+  "n_train": 122,
+  "n_val": 22,
+  "best_epoch": 13,
+  "best_val_acc_move": 1.0,
+  "val_acc_at_best": 1.0,
+  "train_acc_at_best": 0.9344262295081968
+}

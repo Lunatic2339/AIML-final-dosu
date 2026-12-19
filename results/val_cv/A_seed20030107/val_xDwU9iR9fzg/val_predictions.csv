@@ -1,0 +1,13 @@
+﻿source,group,label,occurrence,pos,start,end,y_true,y_pred,move_true,move_pred
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,1,1,1,5.7,18.13,0,0,0,0
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,2,1,1,18.1,31.1,1,1,1,1
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,3,1,1,31.1,43.0,2,2,2,2
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,4,1,1,43.0,55.5,3,3,3,3
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,5,1,1,55.5,67.8,4,4,4,4
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,6,1,1,67.8,80.6,5,5,5,5
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,7,1,1,80.6,93.1,6,6,6,6
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,8,1,1,93.1,105.23,7,7,7,7
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,9,1,1,105.2,117.8,8,8,8,8
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,10,1,1,117.8,127.73,9,9,9,9
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,11,1,1,127.7,140.33,10,10,10,10
+dosu_xDwU9iR9fzg,xDwU9iR9fzg,12,1,1,140.3,155.9,11,11,11,11

@@ -1,0 +1,3 @@
+데모 모델 (seed 71903002) dosu_self1216 프레임 정답률 76.3% (라벨 있고 예측 있는 프레임 4431개)
+영상 프레임 4539/4539개 → C:\Users\anthony\Desktop\Univ Assingments\2026-2\AIML\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\results\demo\dosu_self1216_demo.mp4 (154.3초)
+장면 캡처: 맞음 33.1초, 틀림 77.4초 (영상 시간, 자막 3초 빼고)

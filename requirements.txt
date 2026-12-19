@@ -1,0 +1,15 @@
+# Python 3.10 (mediapipe 0.10.21 이 3.12 까지만 지원)
+# 설치: pip install -r requirements.txt
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+torch==2.14.0
+matplotlib==3.10.9
+pillow==12.3.0
+opencv-contrib-python==4.11.0.86   # mediapipe 가 이 패키지를 씀 (opencv-python 과 같이 깔면 충돌)
+mediapipe==0.10.21                 # p1 키포인트 추출
+viser==1.1.1                       # p1_2 가 불러옴 (3D 재생)
+tqdm==4.70.1
+pytubefix==11.2.2                  # p1 유튜브 영상 받기
+
+# 선택: ffmpeg (pip 아님) 이 PATH 에 있으면 데모 영상에 원본 소리가 들어감. 없으면 소리 없이 저장

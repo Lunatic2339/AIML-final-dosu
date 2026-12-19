@@ -1,0 +1,7 @@
+name,video,label_id,x0,x1,t0,t1,note
+dosu_z43K8r7Vyg8_mid_tight,dosu_z43K8r7Vyg8,z43K8r7Vyg8,0.36,0.64,4.5,282.5,3명 중 가운데 · 좁게 (옆 사람 팔은 적게 들어오지만 팔을 벌리면 손이 잘림)
+dosu_z43K8r7Vyg8_mid_wide,dosu_z43K8r7Vyg8,z43K8r7Vyg8,0.28,0.71,4.5,282.5,3명 중 가운데 · 넉넉하게 (팔다리 범위 0.296~0.689 + 여유 → 안 잘리지만 옆 사람 손이 들어옴)
+dosu_qrDoX1XCsPs_L_tight,dosu_qrDoX1XCsPs,qrDoX1XCsPs,0.20,0.51,90,370,2명 중 왼쪽 · 좁게
+dosu_qrDoX1XCsPs_L_wide,dosu_qrDoX1XCsPs,qrDoX1XCsPs,0.15,0.55,90,370,2명 중 왼쪽 · 넉넉하게 (팔다리 범위 0.167~0.532)
+dosu_qrDoX1XCsPs_R_tight,dosu_qrDoX1XCsPs,qrDoX1XCsPs,0.51,0.85,90,370,2명 중 오른쪽 · 좁게
+dosu_qrDoX1XCsPs_R_wide,dosu_qrDoX1XCsPs,qrDoX1XCsPs,0.47,0.87,90,370,2명 중 오른쪽 · 넉넉하게 (팔다리 범위 0.487~0.855)

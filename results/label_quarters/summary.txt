@@ -1,0 +1,25 @@
+4분의 1 단위 672개 (구간 168개 × 4), 사람 9명
+길이: 중간값 3.13초, 10~90% 2.60~3.53초, 최소 1.90 최대 4.93
+경계에서 시작 자세와의 거리 (cm, Q2~Q4 시작): 동작별 중간값
+   1 다리운동     경계 거리   2.8cm | 길이 3.13초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDDDDDDDD / SSSSSDDSDDSSSDS / DDDDDDDDDDDDDDD
+   2 팔운동      경계 거리   4.0cm | 길이 3.17초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDDDDDDDD / SSSSSSDSSDDDDSS / DDDDDDDDDDDDDDD
+   3 목운동      경계 거리   3.9cm | 길이 2.87초 | Q1 대비 (Q2/Q3/Q4): SSSSSSSSSSSSSSS / SSSSSSSSSSSSSSS / SSSSSSSSSSSSSSS
+   4 가슴운동     경계 거리   2.5cm | 길이 3.10초 | Q1 대비 (Q2/Q3/Q4): SDDDSDDDDDDSDDD / SSSSSSSSSDSSDDD / SSDSSDDDDDDSDDD
+   5 옆구리운동    경계 거리   2.7cm | 길이 3.13초 | Q1 대비 (Q2/Q3/Q4): MMMMMMMMMMMMMMM / SSSSSSSDSDDDSSD / MMMMMMMMMDDMMMM
+   6 등배운동     경계 거리   5.6cm | 길이 3.20초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDDDDDDDD / SDDSDDDDSDDDDDS / DDDDDDDDDDDDDDD
+   7 몸통운동     경계 거리   2.5cm | 길이 3.10초 | Q1 대비 (Q2/Q3/Q4): DMDDDDDDDDDMDDD / SSSSSSDDDDDSDDD / DMDDDDDDDDDMMDD
+   8 팔다리운동 1  경계 거리   3.5cm | 길이 3.10초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDDDDDDDD / SSSSSSSSSSSSSSD / DDDDDDDDDDDDDDD
+   9 온몸운동     경계 거리   2.9cm | 길이 3.07초 | Q1 대비 (Q2/Q3/Q4): DMMMMMMMMMMMMMD / SSSSSSSDSDDSSDS / DMDMMMMMMDDMMMD
+  10 뜀뛰기운동    경계 거리   2.9cm | 길이 2.53초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDDDDDDDD / SSSSSSSSSSSSSSS / DDDDDDDDDDDDDDD
+  11 팔다리운동 2  경계 거리   3.5cm | 길이 3.17초 | Q1 대비 (Q2/Q3/Q4): SDDDDDDDD / SSSSSSDSD / DDDDDDDDD
+  12 숨쉬기운동    경계 거리   8.7cm | 길이 3.87초 | Q1 대비 (Q2/Q3/Q4): DDDDDDDDD / DDSDDDDDS / DDDDDDDDD
+영상(사람)마다: 경계에서 시작 자세와의 거리 중간값 / 같은 위치끼리 거리 중간값 (Q1↔Q3, Q2↔Q4)
+  dosu_1D3AEkrSjzQ             경계  3.2cm | Q1↔Q3  9.4cm, Q2↔Q4  9.0cm | 길이 3.10초
+  dosu_3bqXGMrfY4U             경계  2.2cm | Q1↔Q3  6.5cm, Q2↔Q4  8.2cm | 길이 3.10초
+  dosu_9FJvLKJk2Sw             경계  5.1cm | Q1↔Q3  9.8cm, Q2↔Q4 12.7cm | 길이 3.10초
+  dosu_O8iBqcw0Veo             경계  5.7cm | Q1↔Q3 19.5cm, Q2↔Q4 19.5cm | 길이 3.06초
+  dosu_qrDoX1XCsPs_L_wide      경계  3.7cm | Q1↔Q3  8.6cm, Q2↔Q4 11.6cm | 길이 3.13초
+  dosu_qrDoX1XCsPs_R_wide      경계  2.9cm | Q1↔Q3 10.6cm, Q2↔Q4 11.7cm | 길이 3.10초
+  dosu_self1216                경계  3.5cm | Q1↔Q3 11.4cm, Q2↔Q4  8.4cm | 길이 3.09초
+  dosu_xDwU9iR9fzg             경계  2.2cm | Q1↔Q3  7.0cm, Q2↔Q4  7.7cm | 길이 3.07초
+  dosu_z43K8r7Vyg8_mid_wide    경계  2.5cm | Q1↔Q3  5.9cm, Q2↔Q4  7.8cm | 길이 3.17초

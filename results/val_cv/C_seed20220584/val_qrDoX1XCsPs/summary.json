@@ -1,0 +1,14 @@
+{
+  "variant": "C",
+  "unit": "quarter",
+  "num_classes": 48,
+  "seed": 20220584,
+  "val_mode": "cv",
+  "val_group": "qrDoX1XCsPs",
+  "n_train": 400,
+  "n_val": 176,
+  "best_epoch": 26,
+  "best_val_acc_move": 0.9090909090909091,
+  "val_acc_at_best": 0.29545454545454547,
+  "train_acc_at_best": 0.685
+}

@@ -1,0 +1,433 @@
+﻿panel,true,pred,frames,pct
+"Validation (6 people, leave-one-out)",01 Leg,01 Leg,12048,84.67
+"Validation (6 people, leave-one-out)",01 Leg,02 Arm,233,1.64
+"Validation (6 people, leave-one-out)",01 Leg,03 Neck,95,0.67
+"Validation (6 people, leave-one-out)",01 Leg,04 Chest,666,4.68
+"Validation (6 people, leave-one-out)",01 Leg,05 Side,0,0.0
+"Validation (6 people, leave-one-out)",01 Leg,06 Back-belly,0,0.0
+"Validation (6 people, leave-one-out)",01 Leg,07 Trunk,70,0.49
+"Validation (6 people, leave-one-out)",01 Leg,08 Arm-leg 1,149,1.05
+"Validation (6 people, leave-one-out)",01 Leg,09 Whole-body,5,0.04
+"Validation (6 people, leave-one-out)",01 Leg,10 Jump,120,0.84
+"Validation (6 people, leave-one-out)",01 Leg,11 Arm-leg 2,215,1.51
+"Validation (6 people, leave-one-out)",01 Leg,12 Breathing,628,4.41
+"Validation (6 people, leave-one-out)",02 Arm,01 Leg,127,0.89
+"Validation (6 people, leave-one-out)",02 Arm,02 Arm,11039,77.5
+"Validation (6 people, leave-one-out)",02 Arm,03 Neck,223,1.57
+"Validation (6 people, leave-one-out)",02 Arm,04 Chest,1434,10.07
+"Validation (6 people, leave-one-out)",02 Arm,05 Side,0,0.0
+"Validation (6 people, leave-one-out)",02 Arm,06 Back-belly,0,0.0
+"Validation (6 people, leave-one-out)",02 Arm,07 Trunk,0,0.0
+"Validation (6 people, leave-one-out)",02 Arm,08 Arm-leg 1,975,6.84
+"Validation (6 people, leave-one-out)",02 Arm,09 Whole-body,0,0.0
+"Validation (6 people, leave-one-out)",02 Arm,10 Jump,184,1.29
+"Validation (6 people, leave-one-out)",02 Arm,11 Arm-leg 2,0,0.0
+"Validation (6 people, leave-one-out)",02 Arm,12 Breathing,262,1.84
+"Validation (6 people, leave-one-out)",03 Neck,01 Leg,8,0.06
+"Validation (6 people, leave-one-out)",03 Neck,02 Arm,134,0.97
+"Validation (6 people, leave-one-out)",03 Neck,03 Neck,11730,84.89
+"Validation (6 people, leave-one-out)",03 Neck,04 Chest,106,0.77
+"Validation (6 people, leave-one-out)",03 Neck,05 Side,4,0.03
+"Validation (6 people, leave-one-out)",03 Neck,06 Back-belly,17,0.12
+"Validation (6 people, leave-one-out)",03 Neck,07 Trunk,601,4.35
+"Validation (6 people, leave-one-out)",03 Neck,08 Arm-leg 1,11,0.08
+"Validation (6 people, leave-one-out)",03 Neck,09 Whole-body,0,0.0
+"Validation (6 people, leave-one-out)",03 Neck,10 Jump,1164,8.42
+"Validation (6 people, leave-one-out)",03 Neck,11 Arm-leg 2,2,0.01
+"Validation (6 people, leave-one-out)",03 Neck,12 Breathing,41,0.3
+"Validation (6 people, leave-one-out)",04 Chest,01 Leg,261,1.88
+"Validation (6 people, leave-one-out)",04 Chest,02 Arm,851,6.12
+"Validation (6 people, leave-one-out)",04 Chest,03 Neck,115,0.83
+"Validation (6 people, leave-one-out)",04 Chest,04 Chest,9130,65.62
+"Validation (6 people, leave-one-out)",04 Chest,05 Side,110,0.79
+"Validation (6 people, leave-one-out)",04 Chest,06 Back-belly,61,0.44
+"Validation (6 people, leave-one-out)",04 Chest,07 Trunk,279,2.01
+"Validation (6 people, leave-one-out)",04 Chest,08 Arm-leg 1,1828,13.14
+"Validation (6 people, leave-one-out)",04 Chest,09 Whole-body,448,3.22
+"Validation (6 people, leave-one-out)",04 Chest,10 Jump,185,1.33
+"Validation (6 people, leave-one-out)",04 Chest,11 Arm-leg 2,154,1.11
+"Validation (6 people, leave-one-out)",04 Chest,12 Breathing,492,3.54
+"Validation (6 people, leave-one-out)",05 Side,01 Leg,0,0.0
+"Validation (6 people, leave-one-out)",05 Side,02 Arm,0,0.0
+"Validation (6 people, leave-one-out)",05 Side,03 Neck,0,0.0
+"Validation (6 people, leave-one-out)",05 Side,04 Chest,43,0.31
+"Validation (6 people, leave-one-out)",05 Side,05 Side,12827,91.09
+"Validation (6 people, leave-one-out)",05 Side,06 Back-belly,226,1.6
+"Validation (6 people, leave-one-out)",05 Side,07 Trunk,470,3.34
+"Validation (6 people, leave-one-out)",05 Side,08 Arm-leg 1,116,0.82
+"Validation (6 people, leave-one-out)",05 Side,09 Whole-body,208,1.48
+"Validation (6 people, leave-one-out)",05 Side,10 Jump,192,1.36
+"Validation (6 people, leave-one-out)",05 Side,11 Arm-leg 2,0,0.0
+"Validation (6 people, leave-one-out)",05 Side,12 Breathing,0,0.0
+"Validation (6 people, leave-one-out)",06 Back-belly,01 Leg,14,0.09
+"Validation (6 people, leave-one-out)",06 Back-belly,02 Arm,104,0.69
+"Validation (6 people, leave-one-out)",06 Back-belly,03 Neck,595,3.97
+"Validation (6 people, leave-one-out)",06 Back-belly,04 Chest,109,0.73
+"Validation (6 people, leave-one-out)",06 Back-belly,05 Side,711,4.75
+"Validation (6 people, leave-one-out)",06 Back-belly,06 Back-belly,12706,84.84
+"Validation (6 people, leave-one-out)",06 Back-belly,07 Trunk,667,4.45
+"Validation (6 people, leave-one-out)",06 Back-belly,08 Arm-leg 1,0,0.0
+"Validation (6 people, leave-one-out)",06 Back-belly,09 Whole-body,29,0.19
+"Validation (6 people, leave-one-out)",06 Back-belly,10 Jump,41,0.27
+"Validation (6 people, leave-one-out)",06 Back-belly,11 Arm-leg 2,0,0.0
+"Validation (6 people, leave-one-out)",06 Back-belly,12 Breathing,0,0.0
+"Validation (6 people, leave-one-out)",07 Trunk,01 Leg,60,0.42
+"Validation (6 people, leave-one-out)",07 Trunk,02 Arm,22,0.16
+"Validation (6 people, leave-one-out)",07 Trunk,03 Neck,345,2.43
+"Validation (6 people, leave-one-out)",07 Trunk,04 Chest,126,0.89
+"Validation (6 people, leave-one-out)",07 Trunk,05 Side,65,0.46
+"Validation (6 people, leave-one-out)",07 Trunk,06 Back-belly,208,1.47
+"Validation (6 people, leave-one-out)",07 Trunk,07 Trunk,13007,91.8
+"Validation (6 people, leave-one-out)",07 Trunk,08 Arm-leg 1,35,0.25
+"Validation (6 people, leave-one-out)",07 Trunk,09 Whole-body,81,0.57
+"Validation (6 people, leave-one-out)",07 Trunk,10 Jump,100,0.71
+"Validation (6 people, leave-one-out)",07 Trunk,11 Arm-leg 2,35,0.25
+"Validation (6 people, leave-one-out)",07 Trunk,12 Breathing,85,0.6
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,01 Leg,0,0.0
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,02 Arm,1059,7.61
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,03 Neck,0,0.0
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,04 Chest,416,2.99
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,05 Side,51,0.37
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,06 Back-belly,9,0.06
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,07 Trunk,98,0.7
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,08 Arm-leg 1,10881,78.22
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,09 Whole-body,448,3.22
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,10 Jump,339,2.44
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,11 Arm-leg 2,191,1.37
+"Validation (6 people, leave-one-out)",08 Arm-leg 1,12 Breathing,419,3.01
+"Validation (6 people, leave-one-out)",09 Whole-body,01 Leg,0,0.0
+"Validation (6 people, leave-one-out)",09 Whole-body,02 Arm,11,0.08
+"Validation (6 people, leave-one-out)",09 Whole-body,03 Neck,46,0.33
+"Validation (6 people, leave-one-out)",09 Whole-body,04 Chest,330,2.36
+"Validation (6 people, leave-one-out)",09 Whole-body,05 Side,291,2.08
+"Validation (6 people, leave-one-out)",09 Whole-body,06 Back-belly,0,0.0
+"Validation (6 people, leave-one-out)",09 Whole-body,07 Trunk,9,0.06
+"Validation (6 people, leave-one-out)",09 Whole-body,08 Arm-leg 1,256,1.83
+"Validation (6 people, leave-one-out)",09 Whole-body,09 Whole-body,12647,90.56
+"Validation (6 people, leave-one-out)",09 Whole-body,10 Jump,373,2.67
+"Validation (6 people, leave-one-out)",09 Whole-body,11 Arm-leg 2,1,0.01
+"Validation (6 people, leave-one-out)",09 Whole-body,12 Breathing,1,0.01
+"Validation (6 people, leave-one-out)",10 Jump,01 Leg,24,0.21
+"Validation (6 people, leave-one-out)",10 Jump,02 Arm,26,0.23
+"Validation (6 people, leave-one-out)",10 Jump,03 Neck,231,2.07
+"Validation (6 people, leave-one-out)",10 Jump,04 Chest,110,0.98
+"Validation (6 people, leave-one-out)",10 Jump,05 Side,55,0.49
+"Validation (6 people, leave-one-out)",10 Jump,06 Back-belly,2,0.02
+"Validation (6 people, leave-one-out)",10 Jump,07 Trunk,32,0.29
+"Validation (6 people, leave-one-out)",10 Jump,08 Arm-leg 1,179,1.6
+"Validation (6 people, leave-one-out)",10 Jump,09 Whole-body,171,1.53
+"Validation (6 people, leave-one-out)",10 Jump,10 Jump,10077,90.15
+"Validation (6 people, leave-one-out)",10 Jump,11 Arm-leg 2,99,0.89
+"Validation (6 people, leave-one-out)",10 Jump,12 Breathing,172,1.54
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,01 Leg,481,6.27
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,02 Arm,49,0.64
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,03 Neck,0,0.0
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,04 Chest,112,1.46
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,05 Side,2,0.03
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,06 Back-belly,0,0.0
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,07 Trunk,0,0.0
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,08 Arm-leg 1,191,2.49
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,09 Whole-body,0,0.0
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,10 Jump,83,1.08
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,11 Arm-leg 2,6412,83.62
+"Validation (6 people, leave-one-out)",11 Arm-leg 2,12 Breathing,338,4.41
+"Validation (6 people, leave-one-out)",12 Breathing,01 Leg,621,6.51
+"Validation (6 people, leave-one-out)",12 Breathing,02 Arm,465,4.88
+"Validation (6 people, leave-one-out)",12 Breathing,03 Neck,24,0.25
+"Validation (6 people, leave-one-out)",12 Breathing,04 Chest,242,2.54
+"Validation (6 people, leave-one-out)",12 Breathing,05 Side,0,0.0
+"Validation (6 people, leave-one-out)",12 Breathing,06 Back-belly,0,0.0
+"Validation (6 people, leave-one-out)",12 Breathing,07 Trunk,48,0.5
+"Validation (6 people, leave-one-out)",12 Breathing,08 Arm-leg 1,590,6.19
+"Validation (6 people, leave-one-out)",12 Breathing,09 Whole-body,8,0.08
+"Validation (6 people, leave-one-out)",12 Breathing,10 Jump,305,3.2
+"Validation (6 people, leave-one-out)",12 Breathing,11 Arm-leg 2,333,3.49
+"Validation (6 people, leave-one-out)",12 Breathing,12 Breathing,6898,72.35
+Test 1D3 (YouTube),01 Leg,01 Leg,989,93.66
+Test 1D3 (YouTube),01 Leg,02 Arm,6,0.57
+Test 1D3 (YouTube),01 Leg,03 Neck,0,0.0
+Test 1D3 (YouTube),01 Leg,04 Chest,30,2.84
+Test 1D3 (YouTube),01 Leg,05 Side,0,0.0
+Test 1D3 (YouTube),01 Leg,06 Back-belly,0,0.0
+Test 1D3 (YouTube),01 Leg,07 Trunk,0,0.0
+Test 1D3 (YouTube),01 Leg,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),01 Leg,09 Whole-body,0,0.0
+Test 1D3 (YouTube),01 Leg,10 Jump,3,0.28
+Test 1D3 (YouTube),01 Leg,11 Arm-leg 2,28,2.65
+Test 1D3 (YouTube),01 Leg,12 Breathing,0,0.0
+Test 1D3 (YouTube),02 Arm,01 Leg,9,0.78
+Test 1D3 (YouTube),02 Arm,02 Arm,221,19.18
+Test 1D3 (YouTube),02 Arm,03 Neck,27,2.34
+Test 1D3 (YouTube),02 Arm,04 Chest,400,34.72
+Test 1D3 (YouTube),02 Arm,05 Side,0,0.0
+Test 1D3 (YouTube),02 Arm,06 Back-belly,0,0.0
+Test 1D3 (YouTube),02 Arm,07 Trunk,0,0.0
+Test 1D3 (YouTube),02 Arm,08 Arm-leg 1,97,8.42
+Test 1D3 (YouTube),02 Arm,09 Whole-body,26,2.26
+Test 1D3 (YouTube),02 Arm,10 Jump,0,0.0
+Test 1D3 (YouTube),02 Arm,11 Arm-leg 2,21,1.82
+Test 1D3 (YouTube),02 Arm,12 Breathing,351,30.47
+Test 1D3 (YouTube),03 Neck,01 Leg,0,0.0
+Test 1D3 (YouTube),03 Neck,02 Arm,0,0.0
+Test 1D3 (YouTube),03 Neck,03 Neck,1075,98.71
+Test 1D3 (YouTube),03 Neck,04 Chest,14,1.29
+Test 1D3 (YouTube),03 Neck,05 Side,0,0.0
+Test 1D3 (YouTube),03 Neck,06 Back-belly,0,0.0
+Test 1D3 (YouTube),03 Neck,07 Trunk,0,0.0
+Test 1D3 (YouTube),03 Neck,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),03 Neck,09 Whole-body,0,0.0
+Test 1D3 (YouTube),03 Neck,10 Jump,0,0.0
+Test 1D3 (YouTube),03 Neck,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),03 Neck,12 Breathing,0,0.0
+Test 1D3 (YouTube),04 Chest,01 Leg,24,2.2
+Test 1D3 (YouTube),04 Chest,02 Arm,0,0.0
+Test 1D3 (YouTube),04 Chest,03 Neck,0,0.0
+Test 1D3 (YouTube),04 Chest,04 Chest,1050,96.42
+Test 1D3 (YouTube),04 Chest,05 Side,11,1.01
+Test 1D3 (YouTube),04 Chest,06 Back-belly,0,0.0
+Test 1D3 (YouTube),04 Chest,07 Trunk,0,0.0
+Test 1D3 (YouTube),04 Chest,08 Arm-leg 1,2,0.18
+Test 1D3 (YouTube),04 Chest,09 Whole-body,2,0.18
+Test 1D3 (YouTube),04 Chest,10 Jump,0,0.0
+Test 1D3 (YouTube),04 Chest,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),04 Chest,12 Breathing,0,0.0
+Test 1D3 (YouTube),05 Side,01 Leg,0,0.0
+Test 1D3 (YouTube),05 Side,02 Arm,0,0.0
+Test 1D3 (YouTube),05 Side,03 Neck,0,0.0
+Test 1D3 (YouTube),05 Side,04 Chest,0,0.0
+Test 1D3 (YouTube),05 Side,05 Side,1115,96.79
+Test 1D3 (YouTube),05 Side,06 Back-belly,13,1.13
+Test 1D3 (YouTube),05 Side,07 Trunk,6,0.52
+Test 1D3 (YouTube),05 Side,08 Arm-leg 1,6,0.52
+Test 1D3 (YouTube),05 Side,09 Whole-body,12,1.04
+Test 1D3 (YouTube),05 Side,10 Jump,0,0.0
+Test 1D3 (YouTube),05 Side,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),05 Side,12 Breathing,0,0.0
+Test 1D3 (YouTube),06 Back-belly,01 Leg,0,0.0
+Test 1D3 (YouTube),06 Back-belly,02 Arm,0,0.0
+Test 1D3 (YouTube),06 Back-belly,03 Neck,0,0.0
+Test 1D3 (YouTube),06 Back-belly,04 Chest,0,0.0
+Test 1D3 (YouTube),06 Back-belly,05 Side,6,0.52
+Test 1D3 (YouTube),06 Back-belly,06 Back-belly,1092,94.79
+Test 1D3 (YouTube),06 Back-belly,07 Trunk,54,4.69
+Test 1D3 (YouTube),06 Back-belly,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),06 Back-belly,09 Whole-body,0,0.0
+Test 1D3 (YouTube),06 Back-belly,10 Jump,0,0.0
+Test 1D3 (YouTube),06 Back-belly,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),06 Back-belly,12 Breathing,0,0.0
+Test 1D3 (YouTube),07 Trunk,01 Leg,0,0.0
+Test 1D3 (YouTube),07 Trunk,02 Arm,0,0.0
+Test 1D3 (YouTube),07 Trunk,03 Neck,0,0.0
+Test 1D3 (YouTube),07 Trunk,04 Chest,0,0.0
+Test 1D3 (YouTube),07 Trunk,05 Side,0,0.0
+Test 1D3 (YouTube),07 Trunk,06 Back-belly,0,0.0
+Test 1D3 (YouTube),07 Trunk,07 Trunk,1116,100.0
+Test 1D3 (YouTube),07 Trunk,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),07 Trunk,09 Whole-body,0,0.0
+Test 1D3 (YouTube),07 Trunk,10 Jump,0,0.0
+Test 1D3 (YouTube),07 Trunk,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),07 Trunk,12 Breathing,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,01 Leg,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,02 Arm,14,1.26
+Test 1D3 (YouTube),08 Arm-leg 1,03 Neck,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,04 Chest,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,05 Side,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,06 Back-belly,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,07 Trunk,7,0.63
+Test 1D3 (YouTube),08 Arm-leg 1,08 Arm-leg 1,1073,96.93
+Test 1D3 (YouTube),08 Arm-leg 1,09 Whole-body,13,1.17
+Test 1D3 (YouTube),08 Arm-leg 1,10 Jump,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),08 Arm-leg 1,12 Breathing,0,0.0
+Test 1D3 (YouTube),09 Whole-body,01 Leg,0,0.0
+Test 1D3 (YouTube),09 Whole-body,02 Arm,0,0.0
+Test 1D3 (YouTube),09 Whole-body,03 Neck,0,0.0
+Test 1D3 (YouTube),09 Whole-body,04 Chest,0,0.0
+Test 1D3 (YouTube),09 Whole-body,05 Side,16,1.43
+Test 1D3 (YouTube),09 Whole-body,06 Back-belly,0,0.0
+Test 1D3 (YouTube),09 Whole-body,07 Trunk,0,0.0
+Test 1D3 (YouTube),09 Whole-body,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),09 Whole-body,09 Whole-body,1096,98.21
+Test 1D3 (YouTube),09 Whole-body,10 Jump,4,0.36
+Test 1D3 (YouTube),09 Whole-body,11 Arm-leg 2,0,0.0
+Test 1D3 (YouTube),09 Whole-body,12 Breathing,0,0.0
+Test 1D3 (YouTube),10 Jump,01 Leg,2,0.24
+Test 1D3 (YouTube),10 Jump,02 Arm,0,0.0
+Test 1D3 (YouTube),10 Jump,03 Neck,0,0.0
+Test 1D3 (YouTube),10 Jump,04 Chest,0,0.0
+Test 1D3 (YouTube),10 Jump,05 Side,0,0.0
+Test 1D3 (YouTube),10 Jump,06 Back-belly,0,0.0
+Test 1D3 (YouTube),10 Jump,07 Trunk,0,0.0
+Test 1D3 (YouTube),10 Jump,08 Arm-leg 1,0,0.0
+Test 1D3 (YouTube),10 Jump,09 Whole-body,10,1.18
+Test 1D3 (YouTube),10 Jump,10 Jump,826,97.64
+Test 1D3 (YouTube),10 Jump,11 Arm-leg 2,3,0.35
+Test 1D3 (YouTube),10 Jump,12 Breathing,5,0.59
+Test 1D3 (YouTube),11 Arm-leg 2,01 Leg,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,02 Arm,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,03 Neck,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,04 Chest,3,0.25
+Test 1D3 (YouTube),11 Arm-leg 2,05 Side,1,0.08
+Test 1D3 (YouTube),11 Arm-leg 2,06 Back-belly,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,07 Trunk,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,08 Arm-leg 1,22,1.8
+Test 1D3 (YouTube),11 Arm-leg 2,09 Whole-body,0,0.0
+Test 1D3 (YouTube),11 Arm-leg 2,10 Jump,45,3.68
+Test 1D3 (YouTube),11 Arm-leg 2,11 Arm-leg 2,1130,92.32
+Test 1D3 (YouTube),11 Arm-leg 2,12 Breathing,23,1.88
+Test 1D3 (YouTube),12 Breathing,01 Leg,30,2.25
+Test 1D3 (YouTube),12 Breathing,02 Arm,155,11.64
+Test 1D3 (YouTube),12 Breathing,03 Neck,3,0.23
+Test 1D3 (YouTube),12 Breathing,04 Chest,11,0.83
+Test 1D3 (YouTube),12 Breathing,05 Side,0,0.0
+Test 1D3 (YouTube),12 Breathing,06 Back-belly,0,0.0
+Test 1D3 (YouTube),12 Breathing,07 Trunk,5,0.38
+Test 1D3 (YouTube),12 Breathing,08 Arm-leg 1,61,4.58
+Test 1D3 (YouTube),12 Breathing,09 Whole-body,0,0.0
+Test 1D3 (YouTube),12 Breathing,10 Jump,38,2.85
+Test 1D3 (YouTube),12 Breathing,11 Arm-leg 2,55,4.13
+Test 1D3 (YouTube),12 Breathing,12 Breathing,974,73.12
+Test self1216 (self-recorded),01 Leg,01 Leg,1035,94.26
+Test self1216 (self-recorded),01 Leg,02 Arm,11,1.0
+Test self1216 (self-recorded),01 Leg,03 Neck,0,0.0
+Test self1216 (self-recorded),01 Leg,04 Chest,52,4.74
+Test self1216 (self-recorded),01 Leg,05 Side,0,0.0
+Test self1216 (self-recorded),01 Leg,06 Back-belly,0,0.0
+Test self1216 (self-recorded),01 Leg,07 Trunk,0,0.0
+Test self1216 (self-recorded),01 Leg,08 Arm-leg 1,0,0.0
+Test self1216 (self-recorded),01 Leg,09 Whole-body,0,0.0
+Test self1216 (self-recorded),01 Leg,10 Jump,0,0.0
+Test self1216 (self-recorded),01 Leg,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),01 Leg,12 Breathing,0,0.0
+Test self1216 (self-recorded),02 Arm,01 Leg,0,0.0
+Test self1216 (self-recorded),02 Arm,02 Arm,860,76.44
+Test self1216 (self-recorded),02 Arm,03 Neck,43,3.82
+Test self1216 (self-recorded),02 Arm,04 Chest,87,7.73
+Test self1216 (self-recorded),02 Arm,05 Side,0,0.0
+Test self1216 (self-recorded),02 Arm,06 Back-belly,0,0.0
+Test self1216 (self-recorded),02 Arm,07 Trunk,0,0.0
+Test self1216 (self-recorded),02 Arm,08 Arm-leg 1,126,11.2
+Test self1216 (self-recorded),02 Arm,09 Whole-body,0,0.0
+Test self1216 (self-recorded),02 Arm,10 Jump,0,0.0
+Test self1216 (self-recorded),02 Arm,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),02 Arm,12 Breathing,9,0.8
+Test self1216 (self-recorded),03 Neck,01 Leg,0,0.0
+Test self1216 (self-recorded),03 Neck,02 Arm,0,0.0
+Test self1216 (self-recorded),03 Neck,03 Neck,1053,100.0
+Test self1216 (self-recorded),03 Neck,04 Chest,0,0.0
+Test self1216 (self-recorded),03 Neck,05 Side,0,0.0
+Test self1216 (self-recorded),03 Neck,06 Back-belly,0,0.0
+Test self1216 (self-recorded),03 Neck,07 Trunk,0,0.0
+Test self1216 (self-recorded),03 Neck,08 Arm-leg 1,0,0.0
+Test self1216 (self-recorded),03 Neck,09 Whole-body,0,0.0
+Test self1216 (self-recorded),03 Neck,10 Jump,0,0.0
+Test self1216 (self-recorded),03 Neck,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),03 Neck,12 Breathing,0,0.0
+Test self1216 (self-recorded),04 Chest,01 Leg,97,8.42
+Test self1216 (self-recorded),04 Chest,02 Arm,69,5.99
+Test self1216 (self-recorded),04 Chest,03 Neck,47,4.08
+Test self1216 (self-recorded),04 Chest,04 Chest,721,62.59
+Test self1216 (self-recorded),04 Chest,05 Side,0,0.0
+Test self1216 (self-recorded),04 Chest,06 Back-belly,0,0.0
+Test self1216 (self-recorded),04 Chest,07 Trunk,3,0.26
+Test self1216 (self-recorded),04 Chest,08 Arm-leg 1,117,10.16
+Test self1216 (self-recorded),04 Chest,09 Whole-body,0,0.0
+Test self1216 (self-recorded),04 Chest,10 Jump,15,1.3
+Test self1216 (self-recorded),04 Chest,11 Arm-leg 2,19,1.65
+Test self1216 (self-recorded),04 Chest,12 Breathing,64,5.56
+Test self1216 (self-recorded),05 Side,01 Leg,0,0.0
+Test self1216 (self-recorded),05 Side,02 Arm,22,2.0
+Test self1216 (self-recorded),05 Side,03 Neck,0,0.0
+Test self1216 (self-recorded),05 Side,04 Chest,9,0.82
+Test self1216 (self-recorded),05 Side,05 Side,805,73.32
+Test self1216 (self-recorded),05 Side,06 Back-belly,9,0.82
+Test self1216 (self-recorded),05 Side,07 Trunk,0,0.0
+Test self1216 (self-recorded),05 Side,08 Arm-leg 1,168,15.3
+Test self1216 (self-recorded),05 Side,09 Whole-body,16,1.46
+Test self1216 (self-recorded),05 Side,10 Jump,56,5.1
+Test self1216 (self-recorded),05 Side,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),05 Side,12 Breathing,13,1.18
+Test self1216 (self-recorded),06 Back-belly,01 Leg,96,8.27
+Test self1216 (self-recorded),06 Back-belly,02 Arm,0,0.0
+Test self1216 (self-recorded),06 Back-belly,03 Neck,340,29.29
+Test self1216 (self-recorded),06 Back-belly,04 Chest,13,1.12
+Test self1216 (self-recorded),06 Back-belly,05 Side,22,1.89
+Test self1216 (self-recorded),06 Back-belly,06 Back-belly,646,55.64
+Test self1216 (self-recorded),06 Back-belly,07 Trunk,43,3.7
+Test self1216 (self-recorded),06 Back-belly,08 Arm-leg 1,0,0.0
+Test self1216 (self-recorded),06 Back-belly,09 Whole-body,0,0.0
+Test self1216 (self-recorded),06 Back-belly,10 Jump,1,0.09
+Test self1216 (self-recorded),06 Back-belly,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),06 Back-belly,12 Breathing,0,0.0
+Test self1216 (self-recorded),07 Trunk,01 Leg,22,2.0
+Test self1216 (self-recorded),07 Trunk,02 Arm,121,11.02
+Test self1216 (self-recorded),07 Trunk,03 Neck,7,0.64
+Test self1216 (self-recorded),07 Trunk,04 Chest,50,4.55
+Test self1216 (self-recorded),07 Trunk,05 Side,0,0.0
+Test self1216 (self-recorded),07 Trunk,06 Back-belly,4,0.36
+Test self1216 (self-recorded),07 Trunk,07 Trunk,767,69.85
+Test self1216 (self-recorded),07 Trunk,08 Arm-leg 1,0,0.0
+Test self1216 (self-recorded),07 Trunk,09 Whole-body,14,1.28
+Test self1216 (self-recorded),07 Trunk,10 Jump,113,10.29
+Test self1216 (self-recorded),07 Trunk,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),07 Trunk,12 Breathing,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,01 Leg,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,02 Arm,63,5.43
+Test self1216 (self-recorded),08 Arm-leg 1,03 Neck,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,04 Chest,21,1.81
+Test self1216 (self-recorded),08 Arm-leg 1,05 Side,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,06 Back-belly,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,07 Trunk,22,1.89
+Test self1216 (self-recorded),08 Arm-leg 1,08 Arm-leg 1,870,74.94
+Test self1216 (self-recorded),08 Arm-leg 1,09 Whole-body,10,0.86
+Test self1216 (self-recorded),08 Arm-leg 1,10 Jump,35,3.01
+Test self1216 (self-recorded),08 Arm-leg 1,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),08 Arm-leg 1,12 Breathing,140,12.06
+Test self1216 (self-recorded),09 Whole-body,01 Leg,0,0.0
+Test self1216 (self-recorded),09 Whole-body,02 Arm,11,1.01
+Test self1216 (self-recorded),09 Whole-body,03 Neck,0,0.0
+Test self1216 (self-recorded),09 Whole-body,04 Chest,2,0.18
+Test self1216 (self-recorded),09 Whole-body,05 Side,2,0.18
+Test self1216 (self-recorded),09 Whole-body,06 Back-belly,0,0.0
+Test self1216 (self-recorded),09 Whole-body,07 Trunk,1,0.09
+Test self1216 (self-recorded),09 Whole-body,08 Arm-leg 1,91,8.36
+Test self1216 (self-recorded),09 Whole-body,09 Whole-body,807,74.1
+Test self1216 (self-recorded),09 Whole-body,10 Jump,160,14.69
+Test self1216 (self-recorded),09 Whole-body,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),09 Whole-body,12 Breathing,15,1.38
+Test self1216 (self-recorded),10 Jump,01 Leg,0,0.0
+Test self1216 (self-recorded),10 Jump,02 Arm,0,0.0
+Test self1216 (self-recorded),10 Jump,03 Neck,0,0.0
+Test self1216 (self-recorded),10 Jump,04 Chest,28,3.84
+Test self1216 (self-recorded),10 Jump,05 Side,0,0.0
+Test self1216 (self-recorded),10 Jump,06 Back-belly,0,0.0
+Test self1216 (self-recorded),10 Jump,07 Trunk,0,0.0
+Test self1216 (self-recorded),10 Jump,08 Arm-leg 1,13,1.78
+Test self1216 (self-recorded),10 Jump,09 Whole-body,3,0.41
+Test self1216 (self-recorded),10 Jump,10 Jump,685,93.96
+Test self1216 (self-recorded),10 Jump,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),10 Jump,12 Breathing,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,01 Leg,14,1.22
+Test self1216 (self-recorded),11 Arm-leg 2,02 Arm,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,03 Neck,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,04 Chest,8,0.69
+Test self1216 (self-recorded),11 Arm-leg 2,05 Side,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,06 Back-belly,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,07 Trunk,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,08 Arm-leg 1,8,0.69
+Test self1216 (self-recorded),11 Arm-leg 2,09 Whole-body,0,0.0
+Test self1216 (self-recorded),11 Arm-leg 2,10 Jump,13,1.13
+Test self1216 (self-recorded),11 Arm-leg 2,11 Arm-leg 2,1005,87.24
+Test self1216 (self-recorded),11 Arm-leg 2,12 Breathing,104,9.03
+Test self1216 (self-recorded),12 Breathing,01 Leg,17,1.23
+Test self1216 (self-recorded),12 Breathing,02 Arm,19,1.38
+Test self1216 (self-recorded),12 Breathing,03 Neck,0,0.0
+Test self1216 (self-recorded),12 Breathing,04 Chest,20,1.45
+Test self1216 (self-recorded),12 Breathing,05 Side,0,0.0
+Test self1216 (self-recorded),12 Breathing,06 Back-belly,0,0.0
+Test self1216 (self-recorded),12 Breathing,07 Trunk,0,0.0
+Test self1216 (self-recorded),12 Breathing,08 Arm-leg 1,81,5.88
+Test self1216 (self-recorded),12 Breathing,09 Whole-body,0,0.0
+Test self1216 (self-recorded),12 Breathing,10 Jump,31,2.25
+Test self1216 (self-recorded),12 Breathing,11 Arm-leg 2,0,0.0
+Test self1216 (self-recorded),12 Breathing,12 Breathing,1209,87.8

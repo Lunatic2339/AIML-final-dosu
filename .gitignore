@@ -1,0 +1,42 @@
+# 영상은 올리지 않음 (가이드 규칙: 원본 영상·데모 영상 대신 키포인트만)
+*.mp4
+data/raw_videos/
+
+# 다시 만들 수 있는 중간 데이터 (p1_2 → p2 → p2_window 를 돌리면 생김)
+#   data/dataset/window_X_cv.npy 는 243MB 라 GitHub 한 파일 한도(100MB)도 넘음
+data/processed/
+data/dataset/
+data/output/
+data/test_keypoints/
+
+# 검증용 모델 54개 (점수는 results/ 에 있음, p3 의 cv / fixed 로 다시 만들 수 있음)
+#   최종 모델 checkpoints/final/ 은 올림
+checkpoints/val_cv/
+checkpoints/val_fixed/
+
+# 키포인트는 실제로 쓴 9개만 (학습 7명 + 테스트 2개)
+#   안 쓴 후보 영상 11개와 자르기 변형은 뺌
+data/raw_keypoints/*
+!data/raw_keypoints/dosu_xDwU9iR9fzg.npz
+!data/raw_keypoints/dosu_3bqXGMrfY4U.npz
+!data/raw_keypoints/dosu_z43K8r7Vyg8_mid_wide.npz
+!data/raw_keypoints/dosu_qrDoX1XCsPs_L_wide.npz
+!data/raw_keypoints/dosu_qrDoX1XCsPs_R_wide.npz
+!data/raw_keypoints/dosu_O8iBqcw0Veo.npz
+!data/raw_keypoints/dosu_9FJvLKJk2Sw.npz
+!data/raw_keypoints/dosu_1D3AEkrSjzQ.npz
+!data/raw_keypoints/dosu_self1216.npz
+
+# 영상 장면이 그대로 들어간 그림 (본인 얼굴, 유튜브 영상 속 사람) — 보고서에만 씀
+#   데모 장면은 얼굴 없는 뼈대 버전 (results/demo/snap_*_skeleton.jpg) 을 올림
+results/demo/snap_correct.jpg
+results/demo/snap_wrong.jpg
+results/failure/case1_1D3_arm.jpg
+results/failure/case2_self1216_backbelly.jpg
+results/failure/case3_9FJ_chest.jpg
+results/label_quarters/frames/
+results/side_check/frames_5_9.jpg
+
+# 파이썬이 실행할 때 만드는 파일
+__pycache__/
+*.pyc

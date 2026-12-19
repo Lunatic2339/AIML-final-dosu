@@ -1,0 +1,90 @@
+기준 = 각 동작에서 3bq 1번째 영상의 1번째 조각
+starts = 1번째 조각이 기준 1번째(그대로)와 기준 1번째(좌우반전) 중 어느 쪽에 더 가까운가
+half_acc_pct = (가) D 에서 이 사람을 검증으로 썼을 때, 동작을 맞힌 조각 중 앞/뒤 반쪽까지 맞힌 %
+
+ move       name   who  occurrence  vs_ref_q1_cm  vs_ref_q2_cm  vs_ref_q1_mirror_cm        starts  half_acc_pct
+    3       Neck   3bq           1      0.000000     10.200000             3.700000     same side            50
+    3       Neck   3bq           2      2.000000     10.300000             4.400000     same side            50
+    3       Neck   9FJ           1     15.900000     15.600000            16.100000     same side            48
+    3       Neck   9FJ           2     14.300000     14.100000            14.300000     same side            48
+    3       Neck   O8i           1      5.900000     11.800000             7.200000     same side            57
+    3       Neck   O8i           2      6.400000     11.800000             7.500000     same side            57
+    3       Neck qrD-L           1     10.600000     11.700000            11.300000     same side            47
+    3       Neck qrD-L           2     14.000000     13.400000            13.900000 opposite side            47
+    3       Neck qrD-R           1      6.100000     11.300000             6.600000     same side            57
+    3       Neck qrD-R           2     13.700000     14.900000            13.700000 opposite side            57
+    3       Neck   xDw           1      7.500000     11.200000             8.100000     same side            67
+    3       Neck   z43           1     12.800000     16.500000            13.500000     same side            50
+    3       Neck   z43           2     13.100000     17.000000            13.700000     same side            50
+    5       Side   3bq           1      0.000000     30.100000            26.700001     same side            50
+    5       Side   3bq           2     10.100000     28.700001            28.500000     same side            50
+    5       Side   9FJ           1     28.500000     37.799999            38.099998     same side            79
+    5       Side   9FJ           2     23.500000     36.000000            36.200001     same side            79
+    5       Side   O8i           1     21.799999     34.200001            30.299999     same side            75
+    5       Side   O8i           2     20.799999     34.099998            30.400000     same side            75
+    5       Side qrD-L           1     32.500000     15.600000            15.900000 opposite side             0
+    5       Side qrD-L           2     32.299999     14.700000            14.900000 opposite side             0
+    5       Side qrD-R           1     29.900000     16.500000            15.600000 opposite side             0
+    5       Side qrD-R           2     29.299999     16.200001            15.100000 opposite side             0
+    5       Side   xDw           1     16.600000     28.400000            27.799999     same side            67
+    5       Side   z43           1     12.200000     32.099998            30.700001     same side            62
+    5       Side   z43           2     14.800000     32.700001            30.900000     same side            62
+    7      Trunk   3bq           1      0.000000     13.900000            15.600000     same side            83
+    7      Trunk   3bq           2      8.100000     12.900000            16.500000     same side            83
+    7      Trunk   9FJ           1     13.500000     21.900000            21.900000     same side            79
+    7      Trunk   9FJ           2     14.600000     20.700001            22.400000     same side            79
+    7      Trunk   O8i           1     19.700001     23.200001            23.700001     same side           100
+    7      Trunk   O8i           2     15.400000     19.900000            20.700001     same side           100
+    7      Trunk qrD-L           1     16.400000     12.900000            14.300000 opposite side             0
+    7      Trunk qrD-L           2     22.400000     17.299999            20.700001 opposite side             0
+    7      Trunk qrD-R           1     17.100000     12.800000            17.200001     same side             0
+    7      Trunk qrD-R           2     18.700001     15.800000            18.400000 opposite side             0
+    7      Trunk   xDw           1      7.300000     15.700000            17.200001     same side            92
+    7      Trunk   z43           1      8.200000     15.300000            17.700001     same side            58
+    7      Trunk   z43           2      8.900000     15.200000            17.700001     same side            58
+    9 Whole-body   3bq           1      0.000000     25.100000            22.900000     same side            79
+    9 Whole-body   3bq           2      6.800000     23.799999            23.000000     same side            79
+    9 Whole-body   9FJ           1     14.700000     27.200001            28.799999     same side            67
+    9 Whole-body   9FJ           2     12.800000     31.299999            28.700001     same side            67
+    9 Whole-body   O8i           1     15.700000     31.299999            29.700001     same side            50
+    9 Whole-body   O8i           2     27.299999     20.600000            15.800000 opposite side            50
+    9 Whole-body qrD-L           1     25.299999     12.300000            18.500000 opposite side            12
+    9 Whole-body qrD-L           2     27.400000     13.800000            18.900000 opposite side            12
+    9 Whole-body qrD-R           1     22.100000     12.300000            13.900000 opposite side             0
+    9 Whole-body qrD-R           2     21.000000     14.900000            13.700000 opposite side             0
+    9 Whole-body   xDw           1     11.300000     23.299999            22.100000     same side            45
+    9 Whole-body   z43           1     10.800000     23.299999            23.299999     same side            54
+    9 Whole-body   z43           2     12.300000     24.100000            24.900000     same side            54
+    4      Chest   3bq           1      0.000000     12.900000             6.700000     same side           100
+    4      Chest   3bq           2      3.200000     12.800000             7.600000     same side           100
+    4      Chest   9FJ           1     13.400000     16.400000            14.900000     same side           100
+    4      Chest   9FJ           2     15.400000     17.900000            16.799999     same side           100
+    4      Chest   O8i           1     11.400000     15.500000            13.700000     same side            82
+    4      Chest   O8i           2     10.500000     14.900000            13.000000     same side            82
+    4      Chest qrD-L           1     10.800000     16.400000            12.400000     same side            79
+    4      Chest qrD-L           2      8.400000     14.400000            10.500000     same side            79
+    4      Chest qrD-R           1     11.900000     16.200001            14.300000     same side           100
+    4      Chest qrD-R           2      9.300000     14.500000            11.600000     same side           100
+    4      Chest   xDw           1     12.500000     17.299999            14.300000     same side            50
+    4      Chest   z43           1      7.100000     14.500000            10.000000     same side            96
+    4      Chest   z43           2      7.600000     14.400000            10.200000     same side            96
+    8  Arm-leg 1   3bq           1      0.000000     16.100000             6.200000     same side           100
+    8  Arm-leg 1   3bq           2      4.300000     16.600000             7.600000     same side           100
+    8  Arm-leg 1   9FJ           1     22.200001     25.299999            23.400000     same side           100
+    8  Arm-leg 1   9FJ           2     18.500000     22.200001            20.100000     same side           100
+    8  Arm-leg 1   O8i           1      8.200000     16.700001            10.900000     same side           100
+    8  Arm-leg 1   O8i           2      9.700000     18.100000            12.100000     same side           100
+    8  Arm-leg 1 qrD-L           1      9.400000     19.000000            11.400000     same side           100
+    8  Arm-leg 1 qrD-L           2      9.000000     19.500000            10.200000     same side           100
+    8  Arm-leg 1 qrD-R           1     16.400000     20.299999            18.299999     same side           100
+    8  Arm-leg 1 qrD-R           2      7.000000     16.700001             9.600000     same side           100
+    8  Arm-leg 1   xDw           1      9.000000     17.700001            11.200000     same side           100
+    8  Arm-leg 1   z43           1     10.900000     20.200001            12.900000     same side           100
+    8  Arm-leg 1   z43           2      9.800000     19.500000            12.000000     same side           100
+   11  Arm-leg 2   3bq           1      0.000000     15.300000            10.200000     same side            92
+   11  Arm-leg 2   9FJ           1     13.900000     19.900000            18.100000     same side            60
+   11  Arm-leg 2   O8i           1     11.300000     18.600000            16.799999     same side            92
+   11  Arm-leg 2 qrD-L           1     22.100000     26.700001            21.600000 opposite side            67
+   11  Arm-leg 2 qrD-R           1     21.799999     26.700001            20.600000 opposite side           100
+   11  Arm-leg 2   xDw           1     17.100000     23.600000            19.400000     same side            67
+   11  Arm-leg 2   z43           1      7.000000     17.900000            12.800000     same side           100

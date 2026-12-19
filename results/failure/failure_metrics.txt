@@ -1,0 +1,42 @@
+실패 분석 3 — 틀린 장면 가설을 키포인트로 확인 (* = 테스트 영상)
+
+A. 틀린 구간의 창 (0.25초마다) → 가장 가까운 학습 창의 동작 (입력 자체가 무엇과 닮았나) vs 모델 예측 (seed 71903002)
+  case1 1D3 ② Arm (창 54개)
+    가장 가까운 학습 창: 02 Arm 98%, 04 Chest 0%, 12 Breathing 0%
+    모델 예측          : 02 Arm 17%, 04 Chest 24%, 12 Breathing 30%
+  case2 self1216 ⑥ Back-belly Q2·Q4 (창 26개)
+    가장 가까운 학습 창: 06 Back-belly 31%, 03 Neck 69%
+    모델 예측          : 06 Back-belly 19%, 03 Neck 73%
+  case3 9FJ ④ Chest (창 102개)
+    가장 가까운 학습 창: 04 Chest 90%, 08 Arm-leg 1 0%
+    모델 예측          : 04 Chest 5%, 08 Arm-leg 1 78%
+  기준 (검증 7명, 나머지 6명의 창에서 찾기): 가장 가까운 창이 같은 동작인 비율
+    ② Arm               : xDw 94, 3bq 98, z43 95, qrD-L 100, qrD-R 99, O8i 92, 9FJ 94
+    ⑥ Back-belly Q2·Q4  : xDw 88, 3bq 100, z43 100, qrD-L 98, qrD-R 72, O8i 75, 9FJ 92
+    ④ Chest             : xDw 100, 3bq 100, z43 100, qrD-L 99, qrD-R 97, O8i 95, 9FJ 94
+
+B. case1 가설 '역광·어두운 옷 → 팔 키포인트를 못 잡음': 팔 관절 visibility (0~1)
+       arm_vis_②  arm_vis_other_moves
+who                                  
+xDw         0.94                 0.94
+3bq         0.93                 0.94
+z43         0.87                 0.90
+qrD-L       0.91                 0.90
+qrD-R       0.92                 0.93
+O8i         0.91                 0.90
+9FJ         0.96                 0.94
+1D3*        0.92                 0.96
+self*       0.91                 0.85
+
+C. case3 가설 '9FJ 는 ④ 에서 다리를 ⑧ 처럼 든다': 두 발목 높이 차 95% (cm)
+       foot_lift_④_cm  foot_lift_⑧_cm
+who                                  
+xDw               5.4            22.7
+3bq              13.6            25.3
+z43               6.1            46.6
+qrD-L             6.4            53.8
+qrD-R            10.0            43.6
+O8i              13.5            57.2
+9FJ              33.2            50.1
+1D3*              4.6            58.7
+self*            14.3            29.8

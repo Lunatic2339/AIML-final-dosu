@@ -1,0 +1,15 @@
+{
+  "variant": "E_win",
+  "unit": "window",
+  "num_classes": 24,
+  "seed": 20220584,
+  "val_mode": "cv",
+  "epochs": 30,
+  "val_group": "z43K8r7Vyg8",
+  "n_train": 6050,
+  "n_val": 1096,
+  "best_epoch": 30,
+  "best_val_acc_move": 0.9434306569343066,
+  "val_acc_at_best": 0.8476277372262774,
+  "train_acc_at_best": 0.912396694214876
+}

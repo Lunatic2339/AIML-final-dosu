@@ -1,0 +1,105 @@
+Device: cpu
+[final] E_win seed 71903002 | 검증 = none | 학습 7146개, 검증 0개, 정답 24개
+Epoch 01/30 | Train Loss: 1.9492 | Train Acc: 0.385
+Epoch 02/30 | Train Loss: 1.1163 | Train Acc: 0.619
+Epoch 03/30 | Train Loss: 0.8816 | Train Acc: 0.697
+Epoch 04/30 | Train Loss: 0.7326 | Train Acc: 0.751
+Epoch 05/30 | Train Loss: 0.6518 | Train Acc: 0.779
+Epoch 06/30 | Train Loss: 0.5954 | Train Acc: 0.797
+Epoch 07/30 | Train Loss: 0.5285 | Train Acc: 0.816
+Epoch 08/30 | Train Loss: 0.4995 | Train Acc: 0.827
+Epoch 09/30 | Train Loss: 0.4612 | Train Acc: 0.838
+Epoch 10/30 | Train Loss: 0.4409 | Train Acc: 0.842
+Epoch 11/30 | Train Loss: 0.4386 | Train Acc: 0.846
+Epoch 12/30 | Train Loss: 0.3987 | Train Acc: 0.859
+Epoch 13/30 | Train Loss: 0.3743 | Train Acc: 0.864
+Epoch 14/30 | Train Loss: 0.3836 | Train Acc: 0.864
+Epoch 15/30 | Train Loss: 0.3473 | Train Acc: 0.873
+Epoch 16/30 | Train Loss: 0.3427 | Train Acc: 0.873
+Epoch 17/30 | Train Loss: 0.3282 | Train Acc: 0.879
+Epoch 18/30 | Train Loss: 0.3272 | Train Acc: 0.880
+Epoch 19/30 | Train Loss: 0.3182 | Train Acc: 0.880
+Epoch 20/30 | Train Loss: 0.2979 | Train Acc: 0.889
+Epoch 21/30 | Train Loss: 0.3082 | Train Acc: 0.892
+Epoch 22/30 | Train Loss: 0.2936 | Train Acc: 0.891
+Epoch 23/30 | Train Loss: 0.2729 | Train Acc: 0.899
+Epoch 24/30 | Train Loss: 0.2794 | Train Acc: 0.899
+Epoch 25/30 | Train Loss: 0.2766 | Train Acc: 0.897
+Epoch 26/30 | Train Loss: 0.2754 | Train Acc: 0.900
+Epoch 27/30 | Train Loss: 0.2706 | Train Acc: 0.900
+Epoch 28/30 | Train Loss: 0.2533 | Train Acc: 0.907
+Epoch 29/30 | Train Loss: 0.2458 | Train Acc: 0.910
+Epoch 30/30 | Train Loss: 0.2626 | Train Acc: 0.901
+
+Training completed.
+최종 모델 저장 (epoch 30): C:\Users\anthony\Desktop\Univ Assingments\2026-2\AIML\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\checkpoints\final\E_win_seed71903002.pth
+Device: cpu
+[final] E_win seed 20220584 | 검증 = none | 학습 7146개, 검증 0개, 정답 24개
+Epoch 01/30 | Train Loss: 1.8536 | Train Acc: 0.419
+Epoch 02/30 | Train Loss: 1.0033 | Train Acc: 0.656
+Epoch 03/30 | Train Loss: 0.7974 | Train Acc: 0.726
+Epoch 04/30 | Train Loss: 0.6753 | Train Acc: 0.769
+Epoch 05/30 | Train Loss: 0.5825 | Train Acc: 0.798
+Epoch 06/30 | Train Loss: 0.5224 | Train Acc: 0.816
+Epoch 07/30 | Train Loss: 0.4874 | Train Acc: 0.823
+Epoch 08/30 | Train Loss: 0.4368 | Train Acc: 0.842
+Epoch 09/30 | Train Loss: 0.3855 | Train Acc: 0.856
+Epoch 10/30 | Train Loss: 0.3719 | Train Acc: 0.860
+Epoch 11/30 | Train Loss: 0.3522 | Train Acc: 0.869
+Epoch 12/30 | Train Loss: 0.3363 | Train Acc: 0.871
+Epoch 13/30 | Train Loss: 0.3063 | Train Acc: 0.883
+Epoch 14/30 | Train Loss: 0.2948 | Train Acc: 0.887
+Epoch 15/30 | Train Loss: 0.2725 | Train Acc: 0.895
+Epoch 16/30 | Train Loss: 0.2824 | Train Acc: 0.893
+Epoch 17/30 | Train Loss: 0.2674 | Train Acc: 0.898
+Epoch 18/30 | Train Loss: 0.2622 | Train Acc: 0.900
+Epoch 19/30 | Train Loss: 0.2300 | Train Acc: 0.910
+Epoch 20/30 | Train Loss: 0.2447 | Train Acc: 0.907
+Epoch 21/30 | Train Loss: 0.2545 | Train Acc: 0.904
+Epoch 22/30 | Train Loss: 0.2255 | Train Acc: 0.907
+Epoch 23/30 | Train Loss: 0.2071 | Train Acc: 0.919
+Epoch 24/30 | Train Loss: 0.2306 | Train Acc: 0.915
+Epoch 25/30 | Train Loss: 0.2216 | Train Acc: 0.915
+Epoch 26/30 | Train Loss: 0.2190 | Train Acc: 0.918
+Epoch 27/30 | Train Loss: 0.2203 | Train Acc: 0.914
+Epoch 28/30 | Train Loss: 0.1885 | Train Acc: 0.927
+Epoch 29/30 | Train Loss: 0.1929 | Train Acc: 0.926
+Epoch 30/30 | Train Loss: 0.1811 | Train Acc: 0.930
+
+Training completed.
+최종 모델 저장 (epoch 30): C:\Users\anthony\Desktop\Univ Assingments\2026-2\AIML\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\checkpoints\final\E_win_seed20220584.pth
+Device: cpu
+[final] E_win seed 20030107 | 검증 = none | 학습 7146개, 검증 0개, 정답 24개
+Epoch 01/30 | Train Loss: 1.9309 | Train Acc: 0.396
+Epoch 02/30 | Train Loss: 1.0230 | Train Acc: 0.649
+Epoch 03/30 | Train Loss: 0.8150 | Train Acc: 0.719
+Epoch 04/30 | Train Loss: 0.6917 | Train Acc: 0.766
+Epoch 05/30 | Train Loss: 0.6105 | Train Acc: 0.787
+Epoch 06/30 | Train Loss: 0.5420 | Train Acc: 0.806
+Epoch 07/30 | Train Loss: 0.4781 | Train Acc: 0.837
+Epoch 08/30 | Train Loss: 0.4637 | Train Acc: 0.836
+Epoch 09/30 | Train Loss: 0.4171 | Train Acc: 0.850
+Epoch 10/30 | Train Loss: 0.3948 | Train Acc: 0.850
+Epoch 11/30 | Train Loss: 0.3751 | Train Acc: 0.859
+Epoch 12/30 | Train Loss: 0.3414 | Train Acc: 0.872
+Epoch 13/30 | Train Loss: 0.3407 | Train Acc: 0.871
+Epoch 14/30 | Train Loss: 0.3178 | Train Acc: 0.880
+Epoch 15/30 | Train Loss: 0.3151 | Train Acc: 0.880
+Epoch 16/30 | Train Loss: 0.3249 | Train Acc: 0.877
+Epoch 17/30 | Train Loss: 0.2917 | Train Acc: 0.887
+Epoch 18/30 | Train Loss: 0.2787 | Train Acc: 0.890
+Epoch 19/30 | Train Loss: 0.2824 | Train Acc: 0.888
+Epoch 20/30 | Train Loss: 0.2840 | Train Acc: 0.890
+Epoch 21/30 | Train Loss: 0.2432 | Train Acc: 0.908
+Epoch 22/30 | Train Loss: 0.2507 | Train Acc: 0.904
+Epoch 23/30 | Train Loss: 0.2506 | Train Acc: 0.902
+Epoch 24/30 | Train Loss: 0.2400 | Train Acc: 0.906
+Epoch 25/30 | Train Loss: 0.2383 | Train Acc: 0.907
+Epoch 26/30 | Train Loss: 0.2420 | Train Acc: 0.909
+Epoch 27/30 | Train Loss: 0.2306 | Train Acc: 0.910
+Epoch 28/30 | Train Loss: 0.2237 | Train Acc: 0.914
+Epoch 29/30 | Train Loss: 0.2127 | Train Acc: 0.919
+Epoch 30/30 | Train Loss: 0.2091 | Train Acc: 0.914
+
+Training completed.
+최종 모델 저장 (epoch 30): C:\Users\anthony\Desktop\Univ Assingments\2026-2\AIML\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\checkpoints\final\E_win_seed20030107.pth
